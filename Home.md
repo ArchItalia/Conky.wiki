@@ -52,7 +52,7 @@ a seconda del tipo di installazione potrebbe differire la directory da analizzar
 inoltre in caso modificando anche la linea 5 o 6 da correggere caratteri in piu alla dimensione con cut --complement -c 1-4 dove 1-4 rappresentano i caratteri da tagliare.
 
 ## Conky scompare cliccando sul desktop
-Risolto sostituendo nel file conky.conf alla linea 30  own_window_type = 'desktop', con  own_window_type = 'override',
+Risolto sostituendo nel file conky.conf alla linea 30  own_window_type = 'desktop', con  own_window_type = 'desktop,override',
 
 
 
