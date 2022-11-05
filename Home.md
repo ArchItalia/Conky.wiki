@@ -40,6 +40,9 @@ in linea 59 impostare la propria configurazione:
 - Skylake CPU ${hwmon 0 temp 1}°C
 - (possibly due to new kernel) on the same Skylake CPU I switched to: {hwmon 1 temp 1}°C
 
+## Contributori alla configurazione della community ArchItalia
+- Gianluca D'andrea
+- Luca Ruggeri
 
 # Problemi conosciuti dalla community
 
@@ -53,6 +56,4 @@ Risolto sostituendo nel file conky.conf alla linea 30  own_window_type = 'deskto
 
 
 
-## Contributori alla configurazione della community ArchItalia
-- Gianluca D'andrea
-- Luca Ruggeri
+
