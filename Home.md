@@ -42,6 +42,7 @@ in linea 59 impostare la propria configurazione:
 
 ## EFI xxx/xxx
 a seconda del tipo di installazione potrebbe differire la directory da analizzare potrebbe essere necessario correggere il file disco.sh linea 5 e 6 con /boot/efi al posto di /boot in caso non stampasse le informazioni corrette sulla partizione di boot.
+inoltre in caso modificando anche la linea 5 o 6 da correggere caratteri in piu alla dimensione con cut --complement -c 1-4 dove 1-4 rappresentano i caratteri da tagliare.
 
 ## Contributori alla configurazione della community ArchItalia
 - Gianluca D'andrea
