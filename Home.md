@@ -40,6 +40,9 @@ in linea 59 impostare la propria configurazione:
 - Skylake CPU ${hwmon 0 temp 1}°C
 - (possibly due to new kernel) on the same Skylake CPU I switched to: {hwmon 1 temp 1}°C
 
+## EFI xxx/xxx
+a seconda del tipo di installazione potrebbe differire la directory da analizzare potrebbe essere necessario correggere il file disco.sh linea 5 e 6 con /boot/efi al posto di /boot in caso non stampasse le informazioni corrette sulla partizione di boot.
+
 ## Contributori alla configurazione della community ArchItalia
 - Gianluca D'andrea
 - Luca Ruggeri
