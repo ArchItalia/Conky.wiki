@@ -44,7 +44,7 @@ in linea 59 impostare la propria configurazione:
 - Gianluca D'andrea
 - Luca Ruggeri
 
-# Problemi conosciuti dalla community
+# Problemi conosciuti
 
 
 ## EFI xxx/xxx
