@@ -40,9 +40,18 @@ in linea 59 impostare la propria configurazione:
 - Skylake CPU ${hwmon 0 temp 1}°C
 - (possibly due to new kernel) on the same Skylake CPU I switched to: {hwmon 1 temp 1}°C
 
+
+# Problemi conosciuti dalla community
+
+
 ## EFI xxx/xxx
 a seconda del tipo di installazione potrebbe differire la directory da analizzare potrebbe essere necessario correggere il file disco.sh linea 5 e 6 con /boot/efi al posto di /boot in caso non stampasse le informazioni corrette sulla partizione di boot.
 inoltre in caso modificando anche la linea 5 o 6 da correggere caratteri in piu alla dimensione con cut --complement -c 1-4 dove 1-4 rappresentano i caratteri da tagliare.
+
+## Conky scompare cliccando sul desktop
+Risolto sostituendo nel file conky.conf alla linea 30  own_window_type = 'desktop', con  own_window_type = 'override',
+
+
 
 ## Contributori alla configurazione della community ArchItalia
 - Gianluca D'andrea
